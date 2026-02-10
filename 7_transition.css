@@ -1,0 +1,173 @@
+
+
+body {
+    overflow-x: hidden;
+}
+
+li > a:link, li > a:visited, li > a:hover, li > a:active {
+    text-decoration: none;
+    color: black;
+    padding: 5px;
+    display: block;
+}
+
+#menuItems {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    background-color: lightcyan;
+    width: 15.5%;
+    min-height: 150%;
+    z-index: 100;
+}
+
+#menuItems > button {
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+
+    transition: background-color 0s;
+    text-decoration: none;
+    background-color: lightskyblue;
+    border: black 1.5px solid;
+    padding: 10px;
+    margin: 0.01px;
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+
+}
+
+#menuItems > button:hover {
+    background-color: rgb(133, 186, 203);
+    cursor: pointer;
+}
+
+#jumpMenu { 
+    text-decoration: none;
+    display: none;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(190, 231, 245);
+    width: 100%;
+    text-align: center;
+}
+
+#recentArticles:hover + #jumpMenu,
+#jumpMenu:hover {
+    display: block;
+}
+
+#jumpMenu li:hover {
+    background-color: rgb(133, 186, 203);
+    cursor: pointer;
+}
+
+#jumpMenu a:hover {
+    color: aliceblue;
+}
+
+
+main{
+    overflow-x: hidden;
+    margin-left: 15%;
+}
+
+header {
+    position: fixed;
+    top: 0%;
+    width: 85%;
+    min-height: 15%;
+    font-size: 36px;
+    background-color: cornflowerblue;
+    text-align: center;
+    z-index: 100;
+}
+
+h1{
+    margin-top: 15%;
+    margin-left: 35%;
+    font-style: bold;
+}
+
+#container {
+    position: relative;
+    margin-left: 10px;
+    
+    z-index: 5;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1rem;
+    
+}
+
+#container > article {
+    flex: 1 1 300px;
+    margin: 10px 0px;
+    padding: 10px;
+}
+
+article {
+    scroll-margin-top: 110px;
+    max-width: 100%;
+    color:lightslategray;
+    transition: width 2s, font-size 2s, color 2s;
+}
+
+article:hover {
+    color: black;
+    font-size: 18px;
+}
+
+article > p:first-of-type::first-letter {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 36px;
+}
+
+article > p:first-child {
+    text-align: justify;
+    max-width: 100%;
+}
+
+article > p:last-child::after {
+    content: url("https://en.wikipedia.org/w/skins/Vector/resources/skins.vector.styles/images/link-external-small-ltr-progressive.svg?fb64d");
+
+}
+
+#thanks {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    width: 180px;
+    height: 30px;
+    border: 1px solid black;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: cornflowerblue;
+    text-align: center;
+    font-weight: bold;
+    z-index: 100;
+}
+
+#thanks > a {
+    text-decoration: none;
+    color: black;
+    padding: 5px;
+    display: block;
+}
+
+footer {
+    position: relative;
+    bottom: 0;
+    margin-left: 10px;
+    padding-left: 10px;
+    padding-top: 15px;
+    padding-bottom: 10px;
+    z-index: 5;
+}
